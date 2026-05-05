@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Hex values (for direct CSS use e.g. html/body background) */
+    --bg: #f4f3f0;
+    --bg-2: #eceae5;
+    --bg-3: #e2dfd8;
+    --surface: #ffffff;
+    --surface-2: #f0ede8;
+    --border: #d4d0c8;
+    --text: #1a1916;
+    --text-2: #4a4840;
+    --text-3: #7a7870;
+    --signal: #5b47e0;
+    --signal-dim: #7c6aff;
+    --signal-bg: #ede9ff;
+
+    /* RGB channels — required for Tailwind opacity modifiers (bg-signal/20 etc.) */
+    --bg-rgb: 244 243 240;
+    --bg2-rgb: 236 234 229;
+    --bg3-rgb: 226 223 216;
+    --surface-rgb: 255 255 255;
+    --surface2-rgb: 240 237 232;
+    --border-rgb: 212 208 200;
+    --text-rgb: 26 25 22;
+    --text2-rgb: 74 72 64;
+    --text3-rgb: 122 120 112;
+    --signal-rgb: 91 71 224;
+    --signal-dim-rgb: 124 106 255;
+    --signal-bg-rgb: 237 233 255;
+  }
+
+  .dark {
+    --bg: #070709;
+    --bg-2: #0e0e12;
+    --bg-3: #16161d;
+    --surface: #1e1e28;
+    --surface-2: #282834;
+    --border: #2a2a38;
+    --text: #e8e7f0;
+    --text-2: #b0b0c8;
+    --text-3: #555568;
+    --signal: #7c6aff;
+    --signal-dim: #5a4dd4;
+    --signal-bg: #1a1730;
+
+    --bg-rgb: 7 7 9;
+    --bg2-rgb: 14 14 18;
+    --bg3-rgb: 22 22 29;
+    --surface-rgb: 30 30 40;
+    --surface2-rgb: 40 40 52;
+    --border-rgb: 42 42 56;
+    --text-rgb: 232 231 240;
+    --text2-rgb: 176 176 200;
+    --text3-rgb: 85 85 104;
+    --signal-rgb: 124 106 255;
+    --signal-dim-rgb: 90 77 212;
+    --signal-bg-rgb: 26 23 48;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 2px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-3);
+  }
+}
+
+
